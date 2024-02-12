@@ -1,2 +1,3 @@
 Welcome to **Mektebim.KZ's backend respository**. If you are here, it means you are interested in contributing to the project backend.
 **Mektebim.KZ** is a community initiative spearheaded by **ATI** aimed at providing an alternative platform to Kundelik.KZ. The project's concept revolves around uniting tech enthusiasts to collaborate on creating a valuable asset for our community at no cost. The ultimate deliverable is a comprehensive web and mobile application accessible to teachers, parents, and students alike. If you're interested in contributing to this endeavor, your participation would be greatly appreciated.
+Please, get familiarized with the Architecture & Infrastructure info next.
